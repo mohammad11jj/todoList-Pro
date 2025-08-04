@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo List Pro App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="hamburger-menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="sidebar__top">
+          <h2 class="sidebar__title">Categories</h2>
+          <ul class="sidebar__categories">
+            <li
+              class="sidebar__category sidebar__category--active"
+              data-category="all"
+            >
+              <a href="#" class="sidebar__category-title">
+                <span>🏠</span>
+                <span>All</span>
+              </a>
+              <span class="sidebar__category-number">8</span>
+            </li>
+            <li class="sidebar__category" data-category="Work">
+              <a href="#" class="sidebar__category-title">
+                <span>💼</span>
+                <span>Work</span>
+              </a>
+              <span class="sidebar__category-number">16</span>
+            </li>
+            <li class="sidebar__category" data-category="Study">
+              <a href="#" class="sidebar__category-title">
+                <span>📚</span>
+                <span>Study</span>
+              </a>
+              <span class="sidebar__category-number">6</span>
+            </li>
+            <li class="sidebar__category" data-category="Personal">
+              <a href="#" class="sidebar__category-title">
+                <span>👨</span>
+                <span>Personal</span>
+              </a>
+              <span class="sidebar__category-number">4</span>
+            </li>
+            <li class="sidebar__category" data-category="Health">
+              <a href="#" class="sidebar__category-title">
+                <span>🏥</span>
+                <span>Health</span>
+              </a>
+              <span class="sidebar__category-number">4</span>
+            </li>
+            <li class="sidebar__category" data-category="Shopping">
+              <a href="#" class="sidebar__category-title">
+                <span>🛒</span>
+                <span>Shopping</span>
+              </a>
+              <span class="sidebar__category-number">4</span>
+            </li>
+            <li class="sidebar__category" data-category="Projects">
+              <a href="#" class="sidebar__category-title">
+                <span>💻</span>
+                <span>Projects</span>
+              </a>
+              <span class="sidebar__category-number">4</span>
+            </li>
+            <li class="sidebar__category" data-category="Events">
+              <a href="#" class="sidebar__category-title">
+                <span>🎭</span>
+                <span>Events</span>
+              </a>
+              <span class="sidebar__category-number">4</span>
+            </li>
+          </ul>
+        </div>
+        <div class="sidebar__bottom">
+          <div class="checkbox-wrapper-9 theme-toggle">
+            <input class="tgl tgl-flat" id="cb4-9" type="checkbox" />
+            <label class="tgl-btn" for="cb4-9"></label>
+          </div>
+          <div class="theme">
+            <div class="theme__circle theme__circle-default theme__circle-active" data-color="#eeeeee"></div>
+            <div class="theme__circle theme__circle-blue" data-color="#1E88E5"></div>
+            <div class="theme__circle theme__circle-red" data-color="#E53935"></div>
+            <div class="theme__circle theme__circle-green" data-color="#43A047"></div>
+            <div class="theme__circle theme__circle-yellow" data-color="#FDD835"></div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <div class="content__header">
+          <div class="content__greeting">
+            <h2 class="content__greeting-title">Good Morning, Mohammad!👋</h2>
+            <span class="content__greeting-date">Wed 26 July 2023</span>
+          </div>
+          <div class="content__filter">
+            <span>Sort by :</span>
+            <select class="content__filter-select">
+              <option value="all">All</option>
+              <option value="completed">Completed</option>
+              <option value="uncompleted">Uncompleted</option>
+              <option value="1">⭐</option>
+              <option value="2">⭐⭐</option>
+              <option value="3">⭐⭐⭐</option>
+              <option value="4">⭐⭐⭐⭐</option>
+              <option value="5">⭐⭐⭐⭐⭐</option>
+            </select>
+          </div>
+        </div>
+        <div class="content__body">
+          <div class="todo-list"></div>
+        </div>
+        <div class="new-todo">
+          <i class="fa-solid fa-plus"></i>
+          <span class="new-todo-btn">Create new task</span>
+        </div>
+      </main>
+      <div class="modal">
+        <div class="modal__content">
+          <i class="fa-solid fa-xmark modal__close-btn"></i>
+          <h2 class="modal__title">Add New Task :</h2>
+          <form class="modal__form">
+            <div class="modal__form-input">
+              <span class="modal__form-label">Task title : </span>
+              <input
+                type="text"
+                placeholder="Type your task title..."
+                class="title__input"
+              />
+            </div>
+            <div class="modal__form-textarea">
+              <span class="modal__form-label">Task description :</span>
+              <textarea
+                placeholder="Description"
+                class="description__input"
+              ></textarea>
+            </div>
+            <div class="modal__form-select">
+              <span class="modal__form-label">Choose a category :</span>
+              <select class="modal__cat">
+                <option value="-1">Categories :</option>
+                <option value="Work">Work</option>
+                <option value="Study">Study</option>
+                <option value="Personal">Personal</option>
+                <option value="Health">Health</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Projects">Projects</option>
+                <option value="Events">Events</option>
+              </select>
+
+              <select class="modal__diff">
+                <option value="-1">Difficulty :</option>
+                <option value="1">⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="5">⭐⭐⭐⭐⭐</option>
+              </select>
+            </div>
+            <input type="submit" value="Add" class="modal__form-btn" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://kit.fontawesome.com/4bdeae93dc.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
